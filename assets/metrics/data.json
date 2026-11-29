@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-11-28T20:20:35.438957+00:00",
+  "collected_at": "2026-11-29T07:43:10.448583+00:00",
   "username": "FelipeNCampos",
   "profile": {
     "name": "Felipe Nunes",
@@ -279,7 +279,7 @@
       "name": "NASA-Field-Shift",
       "fork": false,
       "private": false,
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "languages": {
         "Python": 181
@@ -537,41 +537,6 @@
     }
   ],
   "days": [
-    {
-      "date": "2025-11-23",
-      "level": 1,
-      "count": 1
-    },
-    {
-      "date": "2025-11-24",
-      "level": 1,
-      "count": 2
-    },
-    {
-      "date": "2025-11-25",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-26",
-      "level": 1,
-      "count": 5
-    },
-    {
-      "date": "2025-11-27",
-      "level": 1,
-      "count": 4
-    },
-    {
-      "date": "2025-11-28",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-29",
-      "level": 1,
-      "count": 5
-    },
     {
       "date": "2025-11-30",
       "level": 1,
@@ -2389,6 +2354,11 @@
     },
     {
       "date": "2026-11-28",
+      "level": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-11-29",
       "level": 0,
       "count": 0
     }
