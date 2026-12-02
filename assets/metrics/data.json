@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-01T02:39:29.002614+00:00",
+  "collected_at": "2026-12-02T03:05:50.496662+00:00",
   "username": "FelipeNCampos",
   "profile": {
     "name": "Felipe Nunes",
@@ -333,7 +333,7 @@
       "stars": 1,
       "forks": 0,
       "languages": {
-        "HTML": 147650
+        "HTML": 150854
       }
     },
     {
@@ -486,31 +486,6 @@
       "id": "25950289071",
       "type": "CreateEvent",
       "created_at": "2026-10-30T21:52:58Z"
-    },
-    {
-      "id": "25853884756",
-      "type": "CreateEvent",
-      "created_at": "2026-10-30T21:47:48Z"
-    },
-    {
-      "id": "25848165975",
-      "type": "CreateEvent",
-      "created_at": "2026-10-30T12:05:13Z"
-    },
-    {
-      "id": "25792904837",
-      "type": "CreateEvent",
-      "created_at": "2026-10-30T12:04:54Z"
-    },
-    {
-      "id": "25782917861",
-      "type": "CreateEvent",
-      "created_at": "2026-10-30T12:05:03Z"
-    },
-    {
-      "id": "25773264542",
-      "type": "CreateEvent",
-      "created_at": "2026-10-30T12:04:58Z"
     }
   ],
   "days": [
@@ -2346,6 +2321,11 @@
     },
     {
       "date": "2026-12-01",
+      "level": 1,
+      "count": 1
+    },
+    {
+      "date": "2026-12-02",
       "level": 0,
       "count": 0
     }
