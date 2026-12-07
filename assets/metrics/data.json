@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-06T20:43:41.890167+00:00",
+  "collected_at": "2026-12-07T08:37:01.303807+00:00",
   "username": "FelipeNCampos",
   "profile": {
     "name": "Felipe Nunes",
@@ -109,6 +109,14 @@
         "Batchfile": 1370,
         "Scheme": 28
       }
+    },
+    {
+      "name": "ECC",
+      "fork": true,
+      "private": false,
+      "stars": 0,
+      "forks": 0,
+      "languages": {}
     },
     {
       "name": "educly",
@@ -406,6 +414,11 @@
   ],
   "events": [
     {
+      "id": "22472342307",
+      "type": "ForkEvent",
+      "created_at": "2026-12-06T21:17:37Z"
+    },
+    {
       "id": "22317810573",
       "type": "WatchEvent",
       "created_at": "2026-12-04T21:15:35Z"
@@ -519,11 +532,6 @@
       "id": "26690556814",
       "type": "CreateEvent",
       "created_at": "2026-11-09T16:14:19Z"
-    },
-    {
-      "id": "19385529709",
-      "type": "PublicEvent",
-      "created_at": "2026-10-20T23:16:51Z"
     }
   ],
   "days": [
@@ -2349,6 +2357,11 @@
     },
     {
       "date": "2026-12-06",
+      "level": 1,
+      "count": 1
+    },
+    {
+      "date": "2026-12-07",
       "level": 0,
       "count": 0
     }
