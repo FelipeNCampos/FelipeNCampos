@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-16T08:42:56.769058+00:00",
+  "collected_at": "2026-12-16T21:15:42.847382+00:00",
   "username": "FelipeNCampos",
   "profile": {
     "name": "Felipe Nunes",
@@ -482,11 +482,6 @@
       "id": "20570899293",
       "type": "WatchEvent",
       "created_at": "2026-11-18T21:52:09Z"
-    },
-    {
-      "id": "27333540198",
-      "type": "CreateEvent",
-      "created_at": "2026-11-15T20:35:39Z"
     }
   ],
   "days": [
@@ -2327,8 +2322,8 @@
     },
     {
       "date": "2026-12-16",
-      "level": 1,
-      "count": 3
+      "level": 2,
+      "count": 17
     }
   ]
 }
