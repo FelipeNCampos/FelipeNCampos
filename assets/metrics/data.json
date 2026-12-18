@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-17T22:16:05.080633+00:00",
+  "collected_at": "2026-12-18T05:38:54.798443+00:00",
   "username": "FelipeNCampos",
   "profile": {
     "name": "Felipe Nunes",
@@ -2329,6 +2329,11 @@
       "date": "2026-12-17",
       "level": 1,
       "count": 4
+    },
+    {
+      "date": "2026-12-18",
+      "level": 0,
+      "count": 0
     }
   ]
 }
