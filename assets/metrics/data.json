@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-18T05:38:54.798443+00:00",
+  "collected_at": "2026-12-18T13:02:02.108138+00:00",
   "username": "FelipeNCampos",
   "profile": {
     "name": "Felipe Nunes",
@@ -136,14 +136,6 @@
     {
       "name": "elosys",
       "fork": true,
-      "private": false,
-      "stars": 0,
-      "forks": 0,
-      "languages": {}
-    },
-    {
-      "name": "Fabiano_Agenda_Sistema_Frontend",
-      "fork": false,
       "private": false,
       "stars": 0,
       "forks": 0,
@@ -422,11 +414,6 @@
       "id": "22317810573",
       "type": "WatchEvent",
       "created_at": "2026-12-04T21:15:35Z"
-    },
-    {
-      "id": "29092573745",
-      "type": "CreateEvent",
-      "created_at": "2026-12-02T20:52:21Z"
     },
     {
       "id": "22074083745",
