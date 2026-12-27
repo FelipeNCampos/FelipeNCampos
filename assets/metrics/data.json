@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-26T22:05:43.969907+00:00",
+  "collected_at": "2026-12-27T06:02:57.352736+00:00",
   "username": "FelipeNCampos",
   "profile": {
     "name": "Felipe Nunes",
@@ -480,41 +480,6 @@
     }
   ],
   "days": [
-    {
-      "date": "2025-12-21",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-22",
-      "level": 1,
-      "count": 2
-    },
-    {
-      "date": "2025-12-23",
-      "level": 1,
-      "count": 2
-    },
-    {
-      "date": "2025-12-24",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-25",
-      "level": 1,
-      "count": 2
-    },
-    {
-      "date": "2025-12-26",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-27",
-      "level": 1,
-      "count": 5
-    },
     {
       "date": "2025-12-28",
       "level": 1,
@@ -2332,6 +2297,11 @@
     },
     {
       "date": "2026-12-26",
+      "level": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-12-27",
       "level": 0,
       "count": 0
     }
