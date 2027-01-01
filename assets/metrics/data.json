@@ -1,5 +1,5 @@
 {
-  "collected_at": "2027-01-01T07:17:12.323778+00:00",
+  "collected_at": "2027-01-01T20:06:03.729248+00:00",
   "username": "FelipeNCampos",
   "profile": {
     "name": "Felipe Nunes",
@@ -431,11 +431,6 @@
       "id": "22073755652",
       "type": "IssueCommentEvent",
       "created_at": "2026-12-03T01:16:44Z"
-    },
-    {
-      "id": "28890191271",
-      "type": "PushEvent",
-      "created_at": "2026-12-01T17:31:08Z"
     }
   ],
   "days": [
@@ -2286,8 +2281,8 @@
     },
     {
       "date": "2027-01-01",
-      "level": 0,
-      "count": 0
+      "level": 1,
+      "count": 6
     }
   ]
 }
