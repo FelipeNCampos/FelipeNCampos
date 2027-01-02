@@ -1,5 +1,5 @@
 {
-  "collected_at": "2027-01-02T06:49:25.910562+00:00",
+  "collected_at": "2027-01-02T18:35:30.334105+00:00",
   "username": "FelipeNCampos",
   "profile": {
     "name": "Felipe Nunes",
@@ -411,26 +411,6 @@
       "id": "22317810573",
       "type": "WatchEvent",
       "created_at": "2026-12-04T21:15:35Z"
-    },
-    {
-      "id": "22074083745",
-      "type": "PullRequestReviewEvent",
-      "created_at": "2026-12-03T01:20:36Z"
-    },
-    {
-      "id": "22073927454",
-      "type": "PullRequestReviewEvent",
-      "created_at": "2026-12-03T01:18:48Z"
-    },
-    {
-      "id": "22073777862",
-      "type": "PullRequestReviewEvent",
-      "created_at": "2026-12-03T01:17:02Z"
-    },
-    {
-      "id": "22073755652",
-      "type": "IssueCommentEvent",
-      "created_at": "2026-12-03T01:16:44Z"
     }
   ],
   "days": [
